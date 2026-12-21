@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - cash-data:/app/data/db  # keeps your uploaded data when the container restarts
+
+volumes:
+  cash-data:
