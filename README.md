@@ -152,8 +152,9 @@ curl -F "file=@my_payments.xlsx" localhost:8000/api/upload
 
 ## How the project was run
 
-The work was planned as Scrum with three sprints on a GitHub Projects board. Each feature is an issue
-(user story with acceptance criteria) that a commit closes. See the Issues and Projects tabs.
+The work was planned as 12 user stories with acceptance criteria in three sprints (GitHub milestones).
+Each commit closes its story, so the history reads sprint by sprint. Open stories form the backlog.
+See the Issues and Milestones tabs. The code was written with an AI coding assistant.
 
 ## Limitations
 
