@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cash Forecast Lens</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Cash Forecast Lens</h1>
+    <p>13-week liquidity forecast from open invoices and payments, with a risk scenario and an Excel report.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Data</h2>
+      <form id="upload-form" class="row">
+        <input type="file" id="file" accept=".csv,.xlsx" required>
+        <button type="submit">Upload</button>
+        <button type="button" id="reset-btn" class="secondary">Use sample data</button>
+        <a href="/api/sample.csv">Download sample CSV</a>
+      </form>
+      <p class="note">Columns: {{ columns | join(", ") }}. Amount is signed (+ money in, - money out).
+        An empty paid_date means the invoice is still open.</p>
+      <p id="data-status" class="note"></p>
+    </section>
+
+    <section class="card">
+      <h2>Bank position and scenario</h2>
+      <div class="inputs">
+        <label>Opening balance (EUR) <input type="number" id="opening_balance" step="10000" value="{{ defaults.opening_balance | int }}"></label>
+        <label>Credit line (EUR) <input type="number" id="credit_line" step="10000" min="0" value="{{ defaults.credit_line | int }}"></label>
+        <label>Minimum cash (EUR) <input type="number" id="min_cash" step="10000" min="0" value="{{ defaults.min_cash | int }}"></label>
+      </div>
+      <div class="inputs">
+        <label>USD and GBP vs. EUR: <b id="fx_shock_pct-out">0</b>%
+          <input type="range" id="fx_shock_pct" min="-20" max="20" step="1" value="0"></label>
+        <label>Raw material prices: <b id="commodity_shock_pct-out">0</b>%
+          <input type="range" id="commodity_shock_pct" min="-30" max="50" step="5" value="0"></label>
+        <label>Customers pay later by: <b id="delay_days-out">0</b> days
+          <input type="range" id="delay_days" min="0" max="30" step="1" value="0"></label>
+      </div>
+      <button id="excel-btn">Download Excel report</button>
+    </section>
+
+    <section class="card">
+      <h2>Liquidity</h2>
+      <div id="liquidity-tiles" class="tiles"></div>
+      <p id="warning" class="warning"></p>
+      <canvas id="balance-chart" height="120"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>13-week forecast (EUR)</h2>
+      <div class="scroll"><table id="forecast-table"></table></div>
+    </section>
+
+    <section class="card">
+      <h2>Working capital</h2>
+      <div id="wc-tiles" class="tiles"></div>
+      <h3>Open customer invoices by days overdue (EUR)</h3>
+      <div class="scroll"><table id="aging-table"></table></div>
+    </section>
+  </main>
+
+  <footer>
+    Sample data: a made-up machine builder, all companies are fictional. FX rates are planning assumptions
+    (app/config.py). See the README for how the forecast works.
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
