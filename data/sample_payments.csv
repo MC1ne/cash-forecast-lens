@@ -1,0 +1,261 @@
+invoice_date,due_date,paid_date,counterparty,category,amount,currency
+2026-06-01,2026-07-01,2026-07-06,Alpenwerk Fahrzeugbau AG,Customer receipts,46242.78,EUR
+2026-06-01,2026-07-01,2026-06-30,Elektrokomponenten Weber KG,Components,-30723.81,EUR
+2026-06-01,2026-06-01,2026-06-01,Gewerbepark Ost GmbH,Rent,-24000.0,EUR
+2026-06-01,2026-07-16,2026-07-28,Nordlicht Logistik GmbH,Customer receipts,42827.19,EUR
+2026-06-02,2026-08-01,2026-08-11,Great Lakes Equipment Inc.,Customer receipts,53583.86,USD
+2026-06-03,2026-06-17,2026-06-17,Spedition Kraus GmbH,Logistics,-8518.12,EUR
+2026-06-05,2026-07-05,2026-07-13,Brennerbahn Systeme GmbH,Customer receipts,25169.49,EUR
+2026-06-05,2026-07-05,2026-07-06,Metallhandel Sued GmbH,Raw materials,-67793.78,EUR
+2026-06-05,2026-07-20,2026-07-20,Pacific Alloys Corp.,Raw materials,-69941.06,USD
+2026-06-05,2026-07-05,2026-07-10,Thames Rail Components Ltd,Customer receipts,46637.97,GBP
+2026-06-08,2026-07-08,2026-07-16,Brennerbahn Systeme GmbH,Customer receipts,33848.67,EUR
+2026-06-08,2026-06-22,2026-06-22,Spedition Kraus GmbH,Logistics,-9959.6,EUR
+2026-06-10,2026-07-10,2026-07-13,Alpenwerk Fahrzeugbau AG,Customer receipts,43725.97,EUR
+2026-06-10,2026-07-10,2026-07-13,Elektrokomponenten Weber KG,Components,-26322.91,EUR
+2026-06-10,2026-06-10,2026-06-10,Finanzamt (VAT),Taxes,-39328.3,EUR
+2026-06-10,2026-07-10,2026-07-13,Metallhandel Sued GmbH,Raw materials,-76631.14,EUR
+2026-06-11,2026-07-26,2026-08-12,Nordlicht Logistik GmbH,Customer receipts,41659.62,EUR
+2026-06-12,2026-08-11,2026-08-24,Great Lakes Equipment Inc.,Customer receipts,49891.2,USD
+2026-06-15,2026-06-29,2026-06-29,Spedition Kraus GmbH,Logistics,-10417.14,EUR
+2026-06-15,2026-07-15,2026-07-20,Thames Rail Components Ltd,Customer receipts,45920.71,GBP
+2026-06-16,2026-07-16,2026-07-17,Metallhandel Sued GmbH,Raw materials,-79086.61,EUR
+2026-06-16,2026-07-31,2026-08-14,Nordlicht Logistik GmbH,Customer receipts,39254.56,EUR
+2026-06-16,2026-07-31,2026-07-31,Pacific Alloys Corp.,Raw materials,-61685.54,USD
+2026-06-17,2026-07-17,2026-07-24,Alpenwerk Fahrzeugbau AG,Customer receipts,62092.61,EUR
+2026-06-17,2026-07-17,2026-07-20,Brennerbahn Systeme GmbH,Customer receipts,26816.91,EUR
+2026-06-17,2026-08-16,2026-08-25,Great Lakes Equipment Inc.,Customer receipts,70479.71,USD
+2026-06-19,2026-07-19,2026-07-20,Elektrokomponenten Weber KG,Components,-30606.14,EUR
+2026-06-23,2026-07-23,2026-07-22,Metallhandel Sued GmbH,Raw materials,-79438.76,EUR
+2026-06-24,2026-07-24,2026-07-27,Alpenwerk Fahrzeugbau AG,Customer receipts,60593.23,EUR
+2026-06-24,2026-07-24,2026-07-30,Brennerbahn Systeme GmbH,Customer receipts,35770.07,EUR
+2026-06-25,2026-06-25,2026-06-25,Employees (salaries),Payroll,-184304.41,EUR
+2026-06-25,2026-08-24,2026-09-04,Great Lakes Equipment Inc.,Customer receipts,51428.92,USD
+2026-06-25,2026-07-09,2026-07-10,Spedition Kraus GmbH,Logistics,-9213.29,EUR
+2026-06-26,2026-07-26,2026-07-27,Elektrokomponenten Weber KG,Components,-31149.02,EUR
+2026-06-26,2026-08-10,2026-08-24,Nordlicht Logistik GmbH,Customer receipts,46021.88,EUR
+2026-06-28,2026-06-28,2026-06-28,Hausbank (loan repayment),Loan,-15000.0,EUR
+2026-06-29,2026-08-28,2026-09-01,Great Lakes Equipment Inc.,Customer receipts,57234.42,USD
+2026-06-29,2026-07-29,2026-07-30,Metallhandel Sued GmbH,Raw materials,-78900.02,EUR
+2026-06-29,2026-08-13,2026-08-25,Nordlicht Logistik GmbH,Customer receipts,45777.65,EUR
+2026-06-30,2026-07-30,2026-08-03,Alpenwerk Fahrzeugbau AG,Customer receipts,51865.13,EUR
+2026-06-30,2026-07-30,2026-07-31,Brennerbahn Systeme GmbH,Customer receipts,30034.78,EUR
+2026-06-30,2026-07-14,2026-07-14,Spedition Kraus GmbH,Logistics,-8084.25,EUR
+2026-07-01,2026-07-31,2026-07-30,Elektrokomponenten Weber KG,Components,-27203.45,EUR
+2026-07-01,2026-07-01,2026-07-01,Gewerbepark Ost GmbH,Rent,-24000.0,EUR
+2026-07-03,2026-08-17,2026-08-17,Pacific Alloys Corp.,Raw materials,-69157.1,USD
+2026-07-03,2026-08-02,2026-08-10,Thames Rail Components Ltd,Customer receipts,52290.98,GBP
+2026-07-07,2026-09-05,2026-09-14,Great Lakes Equipment Inc.,Customer receipts,70883.99,USD
+2026-07-07,2026-08-21,2026-09-01,Nordlicht Logistik GmbH,Customer receipts,42004.8,EUR
+2026-07-08,2026-08-07,2026-08-10,Alpenwerk Fahrzeugbau AG,Customer receipts,61815.27,EUR
+2026-07-08,2026-07-22,2026-07-22,Spedition Kraus GmbH,Logistics,-8757.44,EUR
+2026-07-09,2026-08-08,2026-08-07,Elektrokomponenten Weber KG,Components,-25623.25,EUR
+2026-07-10,2026-08-09,2026-08-14,Brennerbahn Systeme GmbH,Customer receipts,32351.23,EUR
+2026-07-10,2026-07-10,2026-07-10,Finanzamt (VAT),Taxes,-32674.19,EUR
+2026-07-10,2026-08-09,2026-08-10,Metallhandel Sued GmbH,Raw materials,-76196.57,EUR
+2026-07-13,2026-08-27,2026-09-11,Nordlicht Logistik GmbH,Customer receipts,33107.4,EUR
+2026-07-14,2026-08-13,2026-08-17,Alpenwerk Fahrzeugbau AG,Customer receipts,59862.6,EUR
+2026-07-14,2026-09-12,2026-09-16,Great Lakes Equipment Inc.,Customer receipts,51963.05,USD
+2026-07-14,2026-08-28,2026-08-31,Pacific Alloys Corp.,Raw materials,-60384.95,USD
+2026-07-15,2026-08-14,2026-08-14,Elektrokomponenten Weber KG,Components,-32476.64,EUR
+2026-07-16,2026-08-15,2026-08-14,Metallhandel Sued GmbH,Raw materials,-83521.88,EUR
+2026-07-16,2026-07-30,2026-07-29,Spedition Kraus GmbH,Logistics,-8781.53,EUR
+2026-07-17,2026-08-16,2026-08-24,Brennerbahn Systeme GmbH,Customer receipts,34296.35,EUR
+2026-07-17,2026-08-16,2026-08-13,Thames Rail Components Ltd,Customer receipts,50554.82,GBP
+2026-07-20,2026-08-19,2026-08-19,Alpenwerk Fahrzeugbau AG,Customer receipts,46386.39,EUR
+2026-07-20,2026-08-19,2026-08-25,Brennerbahn Systeme GmbH,Customer receipts,35459.48,EUR
+2026-07-20,2026-09-18,2026-10-02,Great Lakes Equipment Inc.,Customer receipts,60339.75,USD
+2026-07-21,2026-09-04,2026-09-21,Nordlicht Logistik GmbH,Customer receipts,32115.05,EUR
+2026-07-22,2026-08-21,2026-08-24,Metallhandel Sued GmbH,Raw materials,-73676.2,EUR
+2026-07-24,2026-08-23,2026-08-24,Elektrokomponenten Weber KG,Components,-30943.17,EUR
+2026-07-24,2026-08-07,2026-08-10,Spedition Kraus GmbH,Logistics,-9422.11,EUR
+2026-07-25,2026-07-25,2026-07-25,Employees (salaries),Payroll,-182727.58,EUR
+2026-07-27,2026-08-26,2026-08-26,Elektrokomponenten Weber KG,Components,-31679.79,EUR
+2026-07-27,2026-09-25,2026-10-05,Great Lakes Equipment Inc.,Customer receipts,49454.7,USD
+2026-07-28,2026-07-28,2026-07-28,Hausbank (loan repayment),Loan,-15000.0,EUR
+2026-07-28,2026-09-11,2026-09-11,Pacific Alloys Corp.,Raw materials,-63282.46,USD
+2026-07-29,2026-08-28,2026-08-31,Thames Rail Components Ltd,Customer receipts,38571.99,GBP
+2026-07-30,2026-08-29,2026-09-01,Alpenwerk Fahrzeugbau AG,Customer receipts,43616.16,EUR
+2026-07-30,2026-08-29,2026-08-31,Brennerbahn Systeme GmbH,Customer receipts,33149.72,EUR
+2026-07-30,2026-09-13,2026-09-23,Nordlicht Logistik GmbH,Customer receipts,37668.76,EUR
+2026-07-31,2026-08-30,2026-08-31,Metallhandel Sued GmbH,Raw materials,-66012.05,EUR
+2026-07-31,2026-08-14,2026-08-13,Spedition Kraus GmbH,Logistics,-8219.18,EUR
+2026-08-01,2026-08-01,2026-08-01,Gewerbepark Ost GmbH,Rent,-24000.0,EUR
+2026-08-03,2026-09-17,2026-10-05,Nordlicht Logistik GmbH,Customer receipts,34660.98,EUR
+2026-08-06,2026-09-05,2026-09-07,Brennerbahn Systeme GmbH,Customer receipts,30768.84,EUR
+2026-08-06,2026-09-05,2026-09-07,Elektrokomponenten Weber KG,Components,-28330.17,EUR
+2026-08-06,2026-10-05,2026-10-14,Great Lakes Equipment Inc.,Customer receipts,48051.73,USD
+2026-08-06,2026-09-05,2026-09-07,Metallhandel Sued GmbH,Raw materials,-83468.7,EUR
+2026-08-07,2026-09-06,2026-09-07,Alpenwerk Fahrzeugbau AG,Customer receipts,58989.37,EUR
+2026-08-07,2026-08-21,2026-08-24,Spedition Kraus GmbH,Logistics,-10122.46,EUR
+2026-08-10,2026-08-10,2026-08-10,Finanzamt (VAT),Taxes,-29641.4,EUR
+2026-08-10,2026-09-09,2026-09-08,Metallhandel Sued GmbH,Raw materials,-64421.17,EUR
+2026-08-10,2026-09-24,2026-09-25,Pacific Alloys Corp.,Raw materials,-70946.93,USD
+2026-08-10,2026-09-09,2026-09-14,Thames Rail Components Ltd,Customer receipts,52109.71,GBP
+2026-08-11,2026-09-10,2026-09-11,Alpenwerk Fahrzeugbau AG,Customer receipts,45549.88,EUR
+2026-08-11,2026-09-25,2026-10-12,Nordlicht Logistik GmbH,Customer receipts,40675.12,EUR
+2026-08-12,2026-09-11,2026-09-15,Brennerbahn Systeme GmbH,Customer receipts,25508.85,EUR
+2026-08-13,2026-09-12,2026-09-11,Elektrokomponenten Weber KG,Components,-32841.89,EUR
+2026-08-14,2026-10-13,2026-10-14,Great Lakes Equipment Inc.,Customer receipts,60747.03,USD
+2026-08-14,2026-08-28,2026-08-27,Spedition Kraus GmbH,Logistics,-9724.92,EUR
+2026-08-17,2026-09-16,2026-09-16,Alpenwerk Fahrzeugbau AG,Customer receipts,53740.38,EUR
+2026-08-17,2026-09-16,2026-09-15,Elektrokomponenten Weber KG,Components,-28637.08,EUR
+2026-08-19,2026-09-18,2026-09-24,Brennerbahn Systeme GmbH,Customer receipts,27759.71,EUR
+2026-08-19,2026-09-18,2026-09-18,Metallhandel Sued GmbH,Raw materials,-69919.13,EUR
+2026-08-20,2026-10-19,2026-11-02,Great Lakes Equipment Inc.,Customer receipts,51141.08,USD
+2026-08-21,2026-10-05,2026-10-15,Nordlicht Logistik GmbH,Customer receipts,37061.92,EUR
+2026-08-21,2026-09-04,2026-09-03,Spedition Kraus GmbH,Logistics,-8283.79,EUR
+2026-08-24,2026-09-23,2026-09-22,Metallhandel Sued GmbH,Raw materials,-68771.14,EUR
+2026-08-24,2026-10-08,2026-10-20,Nordlicht Logistik GmbH,Customer receipts,46068.32,EUR
+2026-08-24,2026-10-08,2026-10-09,Pacific Alloys Corp.,Raw materials,-65021.89,USD
+2026-08-25,2026-09-24,2026-09-24,Alpenwerk Fahrzeugbau AG,Customer receipts,48859.38,EUR
+2026-08-25,2026-08-25,2026-08-25,Employees (salaries),Payroll,-185689.35,EUR
+2026-08-26,2026-09-25,2026-09-29,Brennerbahn Systeme GmbH,Customer receipts,31535.9,EUR
+2026-08-26,2026-09-25,2026-09-25,Elektrokomponenten Weber KG,Components,-29912.02,EUR
+2026-08-26,2026-10-25,2026-11-05,Great Lakes Equipment Inc.,Customer receipts,62680.27,USD
+2026-08-26,2026-09-09,2026-09-08,Spedition Kraus GmbH,Logistics,-10034.37,EUR
+2026-08-28,2026-08-28,2026-08-28,Hausbank (loan repayment),Loan,-15000.0,EUR
+2026-08-28,2026-09-27,2026-10-06,Thames Rail Components Ltd,Customer receipts,40469.07,GBP
+2026-08-31,2026-10-30,2026-11-12,Great Lakes Equipment Inc.,Customer receipts,63290.72,USD
+2026-08-31,2026-09-14,2026-09-14,Spedition Kraus GmbH,Logistics,-8289.45,EUR
+2026-09-01,2026-09-01,2026-09-01,Gewerbepark Ost GmbH,Rent,-24000.0,EUR
+2026-09-02,2026-10-02,2026-10-05,Alpenwerk Fahrzeugbau AG,Customer receipts,52112.51,EUR
+2026-09-02,2026-10-02,2026-10-01,Metallhandel Sued GmbH,Raw materials,-79355.33,EUR
+2026-09-02,2026-10-17,2026-11-03,Nordlicht Logistik GmbH,Customer receipts,33476.78,EUR
+2026-09-03,2026-10-03,2026-10-05,Brennerbahn Systeme GmbH,Customer receipts,35083.92,EUR
+2026-09-04,2026-10-04,2026-10-05,Elektrokomponenten Weber KG,Components,-28370.88,EUR
+2026-09-07,2026-11-06,2026-11-16,Great Lakes Equipment Inc.,Customer receipts,53988.71,USD
+2026-09-07,2026-10-07,2026-10-09,Thames Rail Components Ltd,Customer receipts,41424.74,GBP
+2026-09-08,2026-10-08,2026-10-12,Alpenwerk Fahrzeugbau AG,Customer receipts,52948.28,EUR
+2026-09-08,2026-10-08,2026-10-08,Elektrokomponenten Weber KG,Components,-24865.64,EUR
+2026-09-08,2026-10-23,2026-10-22,Pacific Alloys Corp.,Raw materials,-71000.43,USD
+2026-09-09,2026-10-09,2026-10-13,Brennerbahn Systeme GmbH,Customer receipts,29321.68,EUR
+2026-09-09,2026-10-24,2026-11-04,Nordlicht Logistik GmbH,Customer receipts,34039.13,EUR
+2026-09-09,2026-09-23,2026-09-23,Spedition Kraus GmbH,Logistics,-10361.37,EUR
+2026-09-10,2026-09-10,2026-09-10,Finanzamt (VAT),Taxes,-33451.29,EUR
+2026-09-11,2026-10-11,2026-10-12,Metallhandel Sued GmbH,Raw materials,-84519.18,EUR
+2026-09-14,2026-10-14,2026-10-14,Elektrokomponenten Weber KG,Components,-27704.97,EUR
+2026-09-14,2026-10-29,2026-11-16,Nordlicht Logistik GmbH,Customer receipts,45737.49,EUR
+2026-09-15,2026-10-15,2026-10-16,Alpenwerk Fahrzeugbau AG,Customer receipts,43848.39,EUR
+2026-09-15,2026-10-15,2026-10-22,Brennerbahn Systeme GmbH,Customer receipts,29135.76,EUR
+2026-09-15,2026-11-14,2026-11-30,Great Lakes Equipment Inc.,Customer receipts,53350.17,USD
+2026-09-15,2026-10-15,2026-10-15,Metallhandel Sued GmbH,Raw materials,-70187.42,EUR
+2026-09-18,2026-10-02,2026-10-02,Spedition Kraus GmbH,Logistics,-10011.63,EUR
+2026-09-21,2026-10-21,2026-10-22,Metallhandel Sued GmbH,Raw materials,-72580.48,EUR
+2026-09-22,2026-10-22,2026-10-22,Elektrokomponenten Weber KG,Components,-28402.29,EUR
+2026-09-23,2026-10-23,2026-11-02,Brennerbahn Systeme GmbH,Customer receipts,29086.52,EUR
+2026-09-23,2026-11-22,2026-12-01,Great Lakes Equipment Inc.,Customer receipts,58473.45,USD
+2026-09-23,2026-11-07,2026-11-20,Nordlicht Logistik GmbH,Customer receipts,34857.09,EUR
+2026-09-23,2026-10-07,2026-10-08,Spedition Kraus GmbH,Logistics,-8969.66,EUR
+2026-09-25,2026-10-25,2026-10-27,Alpenwerk Fahrzeugbau AG,Customer receipts,59842.4,EUR
+2026-09-25,2026-09-25,2026-09-25,Employees (salaries),Payroll,-183921.7,EUR
+2026-09-25,2026-11-09,2026-11-10,Pacific Alloys Corp.,Raw materials,-67587.66,USD
+2026-09-25,2026-10-25,2026-11-02,Thames Rail Components Ltd,Customer receipts,38545.39,GBP
+2026-09-28,2026-10-28,2026-11-03,Alpenwerk Fahrzeugbau AG,Customer receipts,56570.89,EUR
+2026-09-28,2026-09-28,2026-09-28,Hausbank (loan repayment),Loan,-15000.0,EUR
+2026-09-29,2026-11-28,2026-11-30,Great Lakes Equipment Inc.,Customer receipts,64255.63,USD
+2026-09-29,2026-10-29,2026-10-30,Metallhandel Sued GmbH,Raw materials,-75534.14,EUR
+2026-09-30,2026-10-30,2026-11-04,Brennerbahn Systeme GmbH,Customer receipts,31674.71,EUR
+2026-09-30,2026-11-14,2026-11-23,Nordlicht Logistik GmbH,Customer receipts,37218.93,EUR
+2026-09-30,2026-10-14,2026-10-14,Spedition Kraus GmbH,Logistics,-8674.02,EUR
+2026-10-01,2026-10-31,2026-11-02,Elektrokomponenten Weber KG,Components,-31903.41,EUR
+2026-10-01,2026-10-01,2026-10-01,Gewerbepark Ost GmbH,Rent,-24000.0,EUR
+2026-10-05,2026-10-19,2026-10-19,Spedition Kraus GmbH,Logistics,-9256.16,EUR
+2026-10-06,2026-11-05,2026-11-05,Elektrokomponenten Weber KG,Components,-29968.08,EUR
+2026-10-06,2026-12-05,2026-12-14,Great Lakes Equipment Inc.,Customer receipts,63932.49,USD
+2026-10-06,2026-11-05,2026-11-06,Metallhandel Sued GmbH,Raw materials,-69791.31,EUR
+2026-10-06,2026-11-20,2026-11-19,Pacific Alloys Corp.,Raw materials,-54868.97,USD
+2026-10-07,2026-11-21,2026-11-30,Nordlicht Logistik GmbH,Customer receipts,35419.22,EUR
+2026-10-08,2026-11-07,2026-11-13,Brennerbahn Systeme GmbH,Customer receipts,34642.32,EUR
+2026-10-09,2026-11-08,2026-11-13,Alpenwerk Fahrzeugbau AG,Customer receipts,54218.56,EUR
+2026-10-09,2026-11-08,2026-11-09,Thames Rail Components Ltd,Customer receipts,41099.31,GBP
+2026-10-10,2026-10-10,2026-10-10,Finanzamt (VAT),Taxes,-29825.39,EUR
+2026-10-12,2026-11-11,2026-11-23,Brennerbahn Systeme GmbH,Customer receipts,35779.77,EUR
+2026-10-13,2026-11-12,2026-11-11,Elektrokomponenten Weber KG,Components,-28621.22,EUR
+2026-10-13,2026-11-27,2026-12-14,Nordlicht Logistik GmbH,Customer receipts,34361.14,EUR
+2026-10-15,2026-12-14,2026-12-18,Great Lakes Equipment Inc.,Customer receipts,53252.19,USD
+2026-10-15,2026-10-29,2026-10-30,Spedition Kraus GmbH,Logistics,-9588.73,EUR
+2026-10-16,2026-11-15,2026-11-19,Alpenwerk Fahrzeugbau AG,Customer receipts,51883.05,EUR
+2026-10-16,2026-11-15,2026-11-16,Metallhandel Sued GmbH,Raw materials,-64014.85,EUR
+2026-10-20,2026-12-19,,Great Lakes Equipment Inc.,Customer receipts,65847.73,USD
+2026-10-20,2026-12-04,2026-12-04,Pacific Alloys Corp.,Raw materials,-62845.55,USD
+2026-10-21,2026-11-20,2026-11-19,Elektrokomponenten Weber KG,Components,-27013.92,EUR
+2026-10-21,2026-11-20,2026-11-23,Metallhandel Sued GmbH,Raw materials,-73658.05,EUR
+2026-10-21,2026-11-04,2026-11-05,Spedition Kraus GmbH,Logistics,-8304.65,EUR
+2026-10-22,2026-11-21,2026-11-19,Thames Rail Components Ltd,Customer receipts,49981.59,GBP
+2026-10-23,2026-11-22,2026-11-18,Alpenwerk Fahrzeugbau AG,Customer receipts,60141.66,EUR
+2026-10-23,2026-11-22,2026-11-23,Brennerbahn Systeme GmbH,Customer receipts,30329.33,EUR
+2026-10-23,2026-12-07,2026-12-15,Nordlicht Logistik GmbH,Customer receipts,45040.1,EUR
+2026-10-25,2026-10-25,2026-10-25,Employees (salaries),Payroll,-183762.39,EUR
+2026-10-26,2026-12-25,,Great Lakes Equipment Inc.,Customer receipts,69716.12,USD
+2026-10-27,2026-11-26,2026-11-30,Alpenwerk Fahrzeugbau AG,Customer receipts,46410.24,EUR
+2026-10-27,2026-12-11,,Nordlicht Logistik GmbH,Customer receipts,38521.59,EUR
+2026-10-28,2026-10-28,2026-10-28,Hausbank (loan repayment),Loan,-15000.0,EUR
+2026-10-28,2026-11-11,2026-11-11,Spedition Kraus GmbH,Logistics,-10222.4,EUR
+2026-10-30,2026-11-29,2026-12-03,Brennerbahn Systeme GmbH,Customer receipts,30577.46,EUR
+2026-10-30,2026-11-29,2026-11-30,Elektrokomponenten Weber KG,Components,-28799.72,EUR
+2026-10-30,2026-11-29,2026-11-30,Metallhandel Sued GmbH,Raw materials,-63333.61,EUR
+2026-11-01,2026-11-01,2026-11-01,Gewerbepark Ost GmbH,Rent,-24000.0,EUR
+2026-11-02,2026-12-02,2026-12-01,Elektrokomponenten Weber KG,Components,-30241.92,EUR
+2026-11-02,2027-01-01,,Great Lakes Equipment Inc.,Customer receipts,67155.42,USD
+2026-11-03,2026-12-03,2026-12-04,Metallhandel Sued GmbH,Raw materials,-74757.54,EUR
+2026-11-03,2026-11-17,2026-11-17,Spedition Kraus GmbH,Logistics,-8592.93,EUR
+2026-11-03,2026-12-03,2026-12-09,Thames Rail Components Ltd,Customer receipts,49992.9,GBP
+2026-11-04,2026-12-04,2026-12-03,Brennerbahn Systeme GmbH,Customer receipts,30204.37,EUR
+2026-11-05,2026-12-05,2026-12-10,Alpenwerk Fahrzeugbau AG,Customer receipts,52794.99,EUR
+2026-11-05,2026-12-20,,Pacific Alloys Corp.,Raw materials,-65236.33,USD
+2026-11-06,2026-12-21,,Nordlicht Logistik GmbH,Customer receipts,39811.67,EUR
+2026-11-09,2026-12-09,2026-12-08,Elektrokomponenten Weber KG,Components,-32911.62,EUR
+2026-11-10,2026-11-10,2026-11-10,Finanzamt (VAT),Taxes,-38983.22,EUR
+2026-11-10,2026-11-24,2026-11-23,Spedition Kraus GmbH,Logistics,-9845.81,EUR
+2026-11-11,2026-12-11,2026-12-11,Alpenwerk Fahrzeugbau AG,Customer receipts,48398.39,EUR
+2026-11-11,2026-12-11,2026-12-10,Metallhandel Sued GmbH,Raw materials,-77333.2,EUR
+2026-11-12,2026-12-12,2026-12-17,Brennerbahn Systeme GmbH,Customer receipts,25040.35,EUR
+2026-11-12,2026-12-27,,Nordlicht Logistik GmbH,Customer receipts,36452.11,EUR
+2026-11-13,2027-01-12,,Great Lakes Equipment Inc.,Customer receipts,49250.05,USD
+2026-11-16,2027-01-15,,Great Lakes Equipment Inc.,Customer receipts,66667.01,USD
+2026-11-17,2026-12-17,,Alpenwerk Fahrzeugbau AG,Customer receipts,53330.57,EUR
+2026-11-17,2026-12-17,2026-12-16,Elektrokomponenten Weber KG,Components,-29801.25,EUR
+2026-11-17,2027-01-01,,Nordlicht Logistik GmbH,Customer receipts,39440.54,EUR
+2026-11-17,2026-12-01,2026-11-30,Spedition Kraus GmbH,Logistics,-10062.0,EUR
+2026-11-17,2026-12-17,,Thames Rail Components Ltd,Customer receipts,35651.94,GBP
+2026-11-18,2026-12-18,,Brennerbahn Systeme GmbH,Customer receipts,32329.87,EUR
+2026-11-18,2026-12-18,,Metallhandel Sued GmbH,Raw materials,-77937.11,EUR
+2026-11-19,2027-01-03,,Pacific Alloys Corp.,Raw materials,-72476.24,USD
+2026-11-23,2026-12-23,,Brennerbahn Systeme GmbH,Customer receipts,29105.33,EUR
+2026-11-23,2026-12-23,,Elektrokomponenten Weber KG,Components,-33008.85,EUR
+2026-11-23,2026-12-23,,Metallhandel Sued GmbH,Raw materials,-81155.75,EUR
+2026-11-25,2026-12-25,,Alpenwerk Fahrzeugbau AG,Customer receipts,59286.1,EUR
+2026-11-25,2026-11-25,2026-11-25,Employees (salaries),Payroll,-184958.73,EUR
+2026-11-26,2027-01-25,,Great Lakes Equipment Inc.,Customer receipts,63541.04,USD
+2026-11-26,2026-12-10,2026-12-11,Spedition Kraus GmbH,Logistics,-8511.02,EUR
+2026-11-27,2027-01-11,,Nordlicht Logistik GmbH,Customer receipts,41054.92,EUR
+2026-11-28,2026-11-28,2026-11-28,Hausbank (loan repayment),Loan,-15000.0,EUR
+2026-11-30,2026-12-30,,Thames Rail Components Ltd,Customer receipts,40109.14,GBP
+2026-12-01,2026-12-31,,Alpenwerk Fahrzeugbau AG,Customer receipts,56862.94,EUR
+2026-12-01,2026-12-01,2026-12-01,Gewerbepark Ost GmbH,Rent,-24000.0,EUR
+2026-12-01,2027-01-29,,Werkzeugmaschinen Bauer GmbH,Capex,-350000.0,EUR
+2026-12-02,2027-01-01,,Elektrokomponenten Weber KG,Components,-28950.47,EUR
+2026-12-02,2027-01-16,,Nordlicht Logistik GmbH,Customer receipts,44394.26,EUR
+2026-12-02,2026-12-16,2026-12-15,Spedition Kraus GmbH,Logistics,-9464.52,EUR
+2026-12-03,2027-01-02,,Brennerbahn Systeme GmbH,Customer receipts,30201.12,EUR
+2026-12-03,2027-01-02,,Metallhandel Sued GmbH,Raw materials,-79560.57,EUR
+2026-12-04,2027-02-02,,Great Lakes Equipment Inc.,Customer receipts,67937.54,USD
+2026-12-04,2027-01-18,,Pacific Alloys Corp.,Raw materials,-67229.22,USD
+2026-12-07,2026-12-21,,Spedition Kraus GmbH,Logistics,-8706.55,EUR
+2026-12-08,2027-01-07,,Metallhandel Sued GmbH,Raw materials,-73469.27,EUR
+2026-12-09,2027-01-08,,Alpenwerk Fahrzeugbau AG,Customer receipts,59910.66,EUR
+2026-12-09,2027-01-23,,Nordlicht Logistik GmbH,Customer receipts,40892.66,EUR
+2026-12-10,2027-01-09,,Elektrokomponenten Weber KG,Components,-31548.52,EUR
+2026-12-10,2026-12-10,2026-12-10,Finanzamt (VAT),Taxes,-43186.01,EUR
+2026-12-10,2027-02-08,,Great Lakes Equipment Inc.,Customer receipts,61324.23,USD
+2026-12-11,2027-01-10,,Brennerbahn Systeme GmbH,Customer receipts,33728.93,EUR
+2026-12-14,2026-12-28,,Spedition Kraus GmbH,Logistics,-8919.3,EUR
+2026-12-15,2027-01-14,,Alpenwerk Fahrzeugbau AG,Customer receipts,51443.82,EUR
+2026-12-15,2027-01-14,,Metallhandel Sued GmbH,Raw materials,-67703.74,EUR
+2026-12-15,2027-01-14,,Thames Rail Components Ltd,Customer receipts,51935.45,GBP
+2026-12-16,2027-02-14,,Great Lakes Equipment Inc.,Customer receipts,53532.91,USD
+2026-12-17,2027-01-31,,Pacific Alloys Corp.,Raw materials,-68312.03,USD
+2026-12-18,2027-01-17,,Brennerbahn Systeme GmbH,Customer receipts,28159.36,EUR
+2026-12-18,2027-01-17,,Elektrokomponenten Weber KG,Components,-27112.09,EUR
+2026-12-18,2027-02-01,,Nordlicht Logistik GmbH,Customer receipts,37500.12,EUR
